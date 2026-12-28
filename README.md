@@ -1,6 +1,6 @@
 # João Gustavo Silva Guimarães
 
-Estudante de Engenharia de Computação no CEFET-MG, com atuação em **dados, desenvolvimento de software, infraestrutura em nuvem e segurança**.
+Estudante de Engenharia de Computação no CEFET-MG, com atuação em **análise de dados e desenvolvimento de software** e curiosidade pela área de cibersegurança.
 
 [LinkedIn](https://www.linkedin.com/in/joaog-silvag/) · [E-mail](mailto:joaogu.2001@gmail.com)
 
@@ -8,14 +8,12 @@ Estudante de Engenharia de Computação no CEFET-MG, com atuação em **dados, d
 
 **Estagiário de Análise e Engenharia de Dados, Mosaico** (fevereiro a dezembro de 2026)
 
-- Desenvolvimento de sistemas de ETL e mensageria e de scripts para automação de planilhas.
-- Criação e manutenção de dashboards em Power BI e elaboração de relatórios com apoio de IA.
-- Gestão de identidades e acessos (Microsoft 365 e Entra ID) e implantação de cofre de credenciais (Bitwarden).
-- Migração de infraestrutura para máquinas virtuais (KVM) na Hostinger.
+- Apoio em projetos de dados e automação de processos.
+- Elaboração de relatórios e dashboards.
 
 **Estagiário em Desenvolvimento de Software, Bytewer** (desde junho de 2025)
 
-- Implementação de funcionalidades, correção de bugs e migração de dependências com Python, FastAPI, TypeScript, React, Expo e Docker.
+- Implementação de funcionalidades e correção de erros em produtos de software.
 
 **Monitor de Programação de Computadores, CEFET-MG** (setembro a dezembro de 2023)
 
